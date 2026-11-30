@@ -26,6 +26,8 @@
         <aside class="col-md-2 bg-light border-end min-vh-100 p-3">
             <ul class="nav flex-column">
                 <li class="nav-item"><a class="nav-link" href="<c:url value='/admin/home'/>">Tổng quan</a></li>
+                <li class="nav-item"><a class="nav-link" href="<c:url value='/admin/categories'/>">Quản lý danh mục</a></li>
+                <li class="nav-item"><a class="nav-link" href="<c:url value='/admin/users'/>">Quản lý người dùng</a></li>
             </ul>
         </aside>
         <main class="col-md-10 p-4">
@@ -33,5 +35,6 @@
         </main>
     </div>
 </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
