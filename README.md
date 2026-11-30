@@ -31,3 +31,7 @@ META-INF/
       admin/home.jsp
       web/ home.jsp, login.jsp, register.jsp
 ```
+## Khu vực admin (chỉ role ADMIN)
+- `/admin/categories`: CRUD danh mục, tìm kiếm theo tên/mô tả, phân trang (5 bản ghi/trang)
+- `/admin/users`: CRUD người dùng, tìm kiếm theo tên đăng nhập/họ tên/email, phân trang
+- Khi chạy lần đầu, hệ thống tự tạo 12 danh mục mẫu và 7 người dùng mẫu (`user01`..`user07` / `123456`) để xem phân trang.
